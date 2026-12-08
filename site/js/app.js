@@ -1,6 +1,6 @@
 // Construit la page à partir de config.js et data.js.
 // Les noms sont insérés avec textContent et jamais avec innerHTML.
-
+// Ajout du nom GRP8
 (function () {
   "use strict";
 
