@@ -1,5 +1,5 @@
 window.GAME_DATA = {
-// Ajout du nom GRP8
+// Ajout du nom GRP8 - Franck Evina
   // rôles des membres
   roles: [
     { title: "Mage du Terraform",         power: "Détruit et recrée toute une infra sans perdre un seul octet." },

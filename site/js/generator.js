@@ -1,6 +1,6 @@
 // Génération des cartes. Même nom = même carte : le nom est haché
 // puis sert de graine à un générateur pseudo-aléatoire.
-// Ajout du nom GRP8
+// Ajout du nom GRP8 - Franck Evina
 (function () {
   "use strict";
 

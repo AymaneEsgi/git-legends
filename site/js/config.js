@@ -1,6 +1,6 @@
 // Valeurs de démo pour tester en local.
 // Ce fichier est régénéré par le workflow au moment du déploiement.
-// Ajout du nom GRP8
+// Ajout du nom GRP8 - Franck Evina
 window.TEAM_CONFIG = {
   className: "SRC0",
   groupName: "G0",
